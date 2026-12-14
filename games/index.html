@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games · Paper Crane Studio</title>
+<meta name="description" content="Browser games from Paper Crane Studio: Sunward Bay and Akari • Neon Rush.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 20 L15 13 L10 5 L16 12 L28 7 L21 15 L30 19 L18 18 L23 28 L15 19 L7 27 Z' fill='none' stroke='%23d7f6ff' stroke-width='1.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Outfit:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<style>
+.game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 22px; margin-top: 32px; }
+.game-card { display: flex; flex-direction: column; gap: 10px; }
+.game-card .thumb { display: block; }
+.game-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #111; }
+.game-card .thumb:hover img, .game-card .thumb:focus-visible img { outline: 1px solid rgba(215, 246, 255, 0.8); }
+.game-card .kicker { color: var(--cyan); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; margin: 4px 0 0; }
+.game-card h2 { margin: 0; font-size: clamp(26px, 3vw, 36px); }
+.game-card p.desc { margin: 0; color: var(--muted); }
+.game-card .play { align-self: flex-start; margin-top: 6px; padding: 8px 22px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); text-decoration: none; font-size: 14px; }
+.game-card .play:hover, .game-card .play:focus-visible { border-color: var(--cyan); color: var(--cyan); }
+@media (max-width: 720px) { .game-grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body data-root="../">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-nav">
+  <a class="brand" href="../index.html">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 20 L15 13 L10 5 L16 12 L28 7 L21 15 L30 19 L18 18 L23 28 L15 19 L7 27 Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    Paper Crane Studio
+  </a>
+  <input class="nav-check" type="checkbox" id="nav-check">
+  <label class="nav-toggle" for="nav-check"><span class="sr">Menu</span><span class="burger" aria-hidden="true"></span></label>
+  <nav class="nav-links" aria-label="Primary">
+    <details class="drop">
+      <summary>Work</summary>
+      <div class="menu">
+        <a href="../music.html">Music</a>
+        <a href="../music-videos.html">Videos</a>
+        <a href="../art.html">Art</a>
+        <a href="./" aria-current="page">Games</a>
+      </div>
+    </details>
+    <details class="drop">
+      <summary>Akari</summary>
+      <div class="menu">
+        <a href="../akari/">Her looks</a>
+        <a href="../akari/stories/">Stories</a>
+      </div>
+    </details>
+    <details class="drop">
+      <summary>About</summary>
+      <div class="menu">
+        <a href="../about.html">Journey</a>
+        <a href="#connect">Connect</a>
+      </div>
+    </details>
+  </nav>
+</header>
+<main class="page" id="content">
+  <div class="wrap" id="games">
+    <h1>Games</h1>
+    <p class="lede">Browser games made for Paper Crane Studio. Pick one and press Play. They work on desktop and phone.</p>
+    <div class="game-grid">
+      <article class="game-card">
+        <a class="thumb" href="../sunward-bay/" aria-label="Play Sunward Bay">
+          <img src="img/sunward-bay.webp" alt="Sunward Bay at sunset: a red suspension bridge over the bay, a neon city skyline and hot air balloons" width="1280" height="720">
+        </a>
+        <p class="kicker">3D city explorer</p>
+        <h2>Sunward Bay</h2>
+        <p class="desc">Fly over the bay and jump between five views, from Bay Overlook and Vermilion Gate to Lantern Street, Sakura Heights and Skyline Pier. Switch between daylight, sunset and night, or take the Flyover tour.</p>
+        <a class="play" href="../sunward-bay/">Play Sunward Bay</a>
+      </article>
+      <article class="game-card">
+        <a class="thumb" href="../akari-neon-rush/" aria-label="Play Akari Neon Rush">
+          <img src="img/akari-neon-rush.webp" alt="Akari Neon Rush title screen: Akari with headphones in front of a neon city and bridge at sunset" width="1280" height="720" loading="lazy">
+        </a>
+        <p class="kicker">Side-scrolling arcade game</p>
+        <h2>Akari • Neon Rush</h2>
+        <p class="desc">Dash across Neon Bay, ride the Midnight Express and reclaim Sky Tower in a ten-stage pixel arcade game.</p>
+        <a class="play" href="../akari-neon-rush/">Play Akari • Neon Rush</a>
+      </article>
+    </div>
+  </div>
+</main>
+<footer class="site-footer" id="connect">
+  <div class="wrap">
+    <h2>Connect</h2>
+    <ul class="connect">
+      <li><a href="https://www.youtube.com/@hellabayarea" target="_blank" rel="noopener noreferrer"><b>YouTube</b><span>@hellabayarea</span></a></li>
+      <li><a href="https://open.spotify.com/artist/5veTJMjUyzIwWuyG2h6DSA" target="_blank" rel="noopener noreferrer"><b>Spotify</b><span>Artist page</span></a></li>
+      <li><a href="https://suno.com/@detnorske" target="_blank" rel="noopener noreferrer"><b>Suno</b><span>@detnorske</span></a></li>
+      <li><a href="https://x.com/HellaBayArea" target="_blank" rel="noopener noreferrer"><b>X</b><span>@HellaBayArea</span></a></li>
+      <li><a href="https://www.tiktok.com/@hellabayarea88" target="_blank" rel="noopener noreferrer"><b>TikTok</b><span>@hellabayarea88</span></a></li>
+      <li><a href="https://www.amazon.com/hz/wishlist/ls/H9T2JK96ONGY" target="_blank" rel="noopener noreferrer"><b>Wishlist</b><span>Amazon</span></a></li>
+    </ul>
+    <p class="legal">Kyle Ramirez · Paper Crane Studio</p>
+  </div>
+</footer>
+<script src="../js/site.js"></script>
+</body>
+</html>
